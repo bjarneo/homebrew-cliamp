@@ -13,37 +13,37 @@ class Cliamp < Formula
   depends_on "mpg123"
   depends_on "ffmpeg" => :recommended
   depends_on "yt-dlp" => :recommended
-  version "2.4.0"
+  version "2.4.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/bjarneo/cliamp/releases/download/v2.4.0/cliamp-darwin-arm64"
-      sha256 "f12a36efe27d8eaaf1ab489be2270850bea4a0f63f694cc1688693bf13e256b4"
+      url "https://github.com/bjarneo/cliamp/releases/download/v2.4.1/cliamp-darwin-arm64"
+      sha256 "8fa560926d6bd7fbd93a5160917a31cdb9a86ae62db54946e8f22ae2fc0061d7"
     end
     on_intel do
-      url "https://github.com/bjarneo/cliamp/releases/download/v2.4.0/cliamp-darwin-amd64"
-      sha256 "836d0ed3d46a39ea0ff75b17738e77c2652c03fbc46aefb78110cb6664a41ee6"
+      url "https://github.com/bjarneo/cliamp/releases/download/v2.4.1/cliamp-darwin-amd64"
+      sha256 "b78f79455e77d5048b24a24b438cbf0d41eb9e0d376e60dcca1e3d981b75c412"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/bjarneo/cliamp/releases/download/v2.4.0/cliamp-linux-arm64"
-      sha256 "4e686e9b5188030bd3382c7fac997077bbdff8953fbab0003c49874b5f9ea1fc"
+      url "https://github.com/bjarneo/cliamp/releases/download/v2.4.1/cliamp-linux-arm64"
+      sha256 "f4e591542bb834fdff2ca21a85101e9b41a1dd35e28756eccfa1a42c265babb3"
     end
     on_intel do
-      url "https://github.com/bjarneo/cliamp/releases/download/v2.4.0/cliamp-linux-amd64"
-      sha256 "2ee17d8f613d9dd23d124b8f5580111610f5aa396b20f2818e388f7b7a227152"
+      url "https://github.com/bjarneo/cliamp/releases/download/v2.4.1/cliamp-linux-amd64"
+      sha256 "cb6e9a08f2b9617d56b5e472d08d3cd68ad1312a161224a33c6f82e26c1ab2b1"
     end
   end
 
   resource "icon" do
-    url "https://raw.githubusercontent.com/bjarneo/cliamp/v2.4.0/Cliamp.png"
-    sha256 "4f405d464869d13f49bac8cfbd0839e447b111180ab37e8585337966d57c0011"
+    url "https://raw.githubusercontent.com/bjarneo/cliamp/v2.4.1/Cliamp.png"
+    sha256 "5970299c8877716c4ebabfe9024cf5d4e2225afe8b61bee4b5a3218ce28b9292"
   end
 
   resource "desktop" do
-    url "https://raw.githubusercontent.com/bjarneo/cliamp/v2.4.0/cliamp.desktop"
+    url "https://raw.githubusercontent.com/bjarneo/cliamp/v2.4.1/cliamp.desktop"
     sha256 "3e2af63bbd6ddfbee31f2312a82d39d56bb332d209f2593450a4c93194386ebe"
   end
 
