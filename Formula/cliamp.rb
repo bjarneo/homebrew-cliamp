@@ -13,37 +13,37 @@ class Cliamp < Formula
   depends_on "mpg123"
   depends_on "ffmpeg" => :recommended
   depends_on "yt-dlp" => :recommended
-  version "2.4.1"
+  version "2.5.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/bjarneo/cliamp/releases/download/v2.4.1/cliamp-darwin-arm64"
-      sha256 "8fa560926d6bd7fbd93a5160917a31cdb9a86ae62db54946e8f22ae2fc0061d7"
+      url "https://github.com/bjarneo/cliamp/releases/download/v2.5.0/cliamp-darwin-arm64"
+      sha256 "de8c93d1286bf557aa36b23d77441caacd1d164d7101506c9db75bb46361d66c"
     end
     on_intel do
-      url "https://github.com/bjarneo/cliamp/releases/download/v2.4.1/cliamp-darwin-amd64"
-      sha256 "b78f79455e77d5048b24a24b438cbf0d41eb9e0d376e60dcca1e3d981b75c412"
+      url "https://github.com/bjarneo/cliamp/releases/download/v2.5.0/cliamp-darwin-amd64"
+      sha256 "9cbf86f5bf90fabe87135fdd0f5c2e055bda8ad77b78295814336297e0b15207"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/bjarneo/cliamp/releases/download/v2.4.1/cliamp-linux-arm64"
-      sha256 "f4e591542bb834fdff2ca21a85101e9b41a1dd35e28756eccfa1a42c265babb3"
+      url "https://github.com/bjarneo/cliamp/releases/download/v2.5.0/cliamp-linux-arm64"
+      sha256 "e470739537ae06b3055db2ad94335f88a617dca14e2865e613cd225f55157daf"
     end
     on_intel do
-      url "https://github.com/bjarneo/cliamp/releases/download/v2.4.1/cliamp-linux-amd64"
-      sha256 "cb6e9a08f2b9617d56b5e472d08d3cd68ad1312a161224a33c6f82e26c1ab2b1"
+      url "https://github.com/bjarneo/cliamp/releases/download/v2.5.0/cliamp-linux-amd64"
+      sha256 "81e08ccc2b48f4ba5a4b293283a01448c945bc3dff6012b6dedf6be8ef6bc8c2"
     end
   end
 
   resource "icon" do
-    url "https://raw.githubusercontent.com/bjarneo/cliamp/v2.4.1/Cliamp.png"
+    url "https://raw.githubusercontent.com/bjarneo/cliamp/v2.5.0/Cliamp.png"
     sha256 "5970299c8877716c4ebabfe9024cf5d4e2225afe8b61bee4b5a3218ce28b9292"
   end
 
   resource "desktop" do
-    url "https://raw.githubusercontent.com/bjarneo/cliamp/v2.4.1/cliamp.desktop"
+    url "https://raw.githubusercontent.com/bjarneo/cliamp/v2.5.0/cliamp.desktop"
     sha256 "3e2af63bbd6ddfbee31f2312a82d39d56bb332d209f2593450a4c93194386ebe"
   end
 
